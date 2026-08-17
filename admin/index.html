@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#111827"
+    >
+
+    <title>LM Learn — Admin Panel</title>
+
+    <link
+        rel="stylesheet"
+        href="admin.css"
+    >
+</head>
+
+<body>
+
+    <!-- =========================================
+         ADMIN HEADER
+    ========================================== -->
+
+    <header class="admin-header">
+
+        <div class="admin-brand">
+
+            <div class="admin-logo">
+                LM
+            </div>
+
+            <div>
+                <h1>LM Learn</h1>
+
+                <span>
+                    Admin Panel
+                </span>
+            </div>
+
+        </div>
+
+
+        <button
+            class="admin-profile"
+            id="adminProfile"
+            aria-label="Admin profile"
+        >
+            👤
+        </button>
+
+    </header>
+
+
+    <!-- =========================================
+         MAIN ADMIN CONTENT
+    ========================================== -->
+
+    <main class="admin-main">
+
+
+        <!-- =====================================
+             DASHBOARD OVERVIEW
+        ====================================== -->
+
+        <section class="dashboard-section">
+
+            <div class="page-title">
+
+                <div>
+
+                    <span class="page-label">
+                        DASHBOARD
+                    </span>
+
+                    <h2>
+                        Welcome back 👋
+                    </h2>
+
+                    <p>
+                        Manage your courses and videos
+                        from one place.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="add-video-button"
+                    id="openAddVideo"
+                >
+
+                    <span>
+                        +
+                    </span>
+
+                    Add Video
+
+                </button>
+
+            </div>
+
+
+            <!-- =================================
+                 STAT CARDS
+            ================================== -->
+
+            <div class="stats-grid">
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon purple">
+                        🎬
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Total Videos
+                        </span>
+
+                        <strong id="totalVideos">
+                            0
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+                        📚
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Courses
+                        </span>
+
+                        <strong id="totalCourses">
+                            0
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+                        👥
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Users
+                        </span>
+
+                        <strong id="totalUsers">
+                            0
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon orange">
+                        👁️
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Video Views
+                        </span>
+
+                        <strong id="totalViews">
+                            0
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             QUICK ACTIONS
+        ====================================== -->
+
+        <section class="quick-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        QUICK ACTIONS
+                    </span>
+
+                    <h3>
+                        Manage Content
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="quick-grid">
+
+
+                <button
+                    class="quick-card"
+                    id="quickAddVideo"
+                >
+
+                    <div class="quick-icon">
+                        🎥
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Add Video
+                        </strong>
+
+                        <span>
+                            Publish a new video
+                        </span>
+
+                    </div>
+
+                    <b>
+                        →
+                    </b>
+
+                </button>
+
+
+                <button
+                    class="quick-card"
+                    id="quickAddCourse"
+                >
+
+                    <div class="quick-icon">
+                        📚
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Add Course
+                        </strong>
+
+                        <span>
+                            Create a new course
+                        </span>
+
+                    </div>
+
+                    <b>
+                        →
+                    </b>
+
+                </button>
+
+
+                <button
+                    class="quick-card"
+                    id="quickManageVideos"
+                >
+
+                    <div class="quick-icon">
+                        🗂️
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Manage Videos
+                        </strong>
+
+                        <span>
+                            Edit or remove videos
+                        </span>
+
+                    </div>
+
+                    <b>
+                        →
+                    </b>
+
+                </button>
+
+
+                <button
+                    class="quick-card"
+                    id="quickAds"
+                >
+
+                    <div class="quick-icon">
+                        📢
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Advertisements
+                        </strong>
+
+                        <span>
+                            Manage sponsored content
+                        </span>
+
+                    </div>
+
+                    <b>
+                        →
+                    </b>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             RECENT VIDEOS
+        ====================================== -->
+
+        <section class="videos-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        CONTENT
+                    </span>
+
+                    <h3>
+                        Recent Videos
+                    </h3>
+
+                </div>
+
+
+                <button
+                    class="view-all"
+                    id="viewAllVideos"
+                >
+                    View all
+                </button>
+
+            </div>
+
+
+            <div
+                class="video-list"
+                id="videoList"
+            >
+
+                <!-- JavaScript will insert videos here -->
+
+                <div
+                    class="empty-state"
+                    id="emptyVideos"
+                >
+
+                    <div class="empty-icon">
+                        🎬
+                    </div>
+
+                    <h4>
+                        No videos yet
+                    </h4>
+
+                    <p>
+                        Add your first video to start
+                        building your library.
+                    </p>
+
+                    <button
+                        id="emptyAddVideo"
+                        class="empty-button"
+                    >
+                        + Add First Video
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =========================================
+         ADD VIDEO MODAL
+    ========================================== -->
+
+    <div
+        class="admin-modal"
+        id="addVideoModal"
+        aria-hidden="true"
+    >
+
+        <div
+            class="admin-modal-overlay"
+            id="modalOverlay"
+        ></div>
+
+
+        <div class="admin-modal-content">
+
+
+            <!-- Modal Header -->
+
+            <div class="modal-header">
+
+                <div>
+
+                    <span class="modal-label">
+                        CONTENT
+                    </span>
+
+                    <h2>
+                        Add New Video
+                    </h2>
+
+                    <p>
+                        Add a video to your learning
+                        library.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="modal-close"
+                    id="closeAddVideo"
+                    aria-label="Close"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <!-- =================================
+                 VIDEO FORM
+            ================================== -->
+
+            <form
+                id="videoForm"
+                autocomplete="off"
+            >
+
+
+                <!-- Thumbnail -->
+
+                <div class="form-group">
+
+                    <label for="videoThumbnail">
+                        Thumbnail
+                    </label>
+
+                    <div class="thumbnail-input">
+
+                        <div
+                            class="thumbnail-preview"
+                            id="thumbnailPreview"
+                        >
+                            🖼️
+                        </div>
+
+                        <div>
+
+                            <input
+                                type="url"
+                                id="videoThumbnail"
+                                name="thumbnail"
+                                placeholder="Thumbnail image URL"
+                            >
+
+                            <small>
+                                Use a public image URL.
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Title -->
+
+                <div class="form-group">
+
+                    <label for="videoTitle">
+                        Video Title
+                    </label>
+
+                    <input
+                        type="text"
+                        id="videoTitle"
+                        name="title"
+                        placeholder="Example: English Lesson 01"
+                        maxlength="120"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Description -->
+
+                <div class="form-group">
+
+                    <label for="videoDescription">
+                        Description
+                    </label>
+
+                    <textarea
+                        id="videoDescription"
+                        name="description"
+                        placeholder="Write a short description..."
+                        maxlength="500"
+                        rows="4"
+                    ></textarea>
+
+                </div>
+
+
+                <!-- Category -->
+
+                <div class="form-group">
+
+                    <label for="videoCategory">
+                        Category
+                    </label>
+
+                    <select
+                        id="videoCategory"
+                        name="category"
+                        required
+                    >
+
+                        <option value="">
+                            Select category
+                        </option>
+
+                        <option value="language">
+                            🌍 Languages
+                        </option>
+
+                        <option value="technology">
+                            💻 Technology
+                        </option>
+
+                        <option value="business">
+                            💼 Business
+                        </option>
+
+                        <option value="education">
+                            🎓 Education
+                        </option>
+
+                        <option value="other">
+                            📁 Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Course -->
+
+                <div class="form-group">
+
+                    <label for="videoCourse">
+                        Course
+                    </label>
+
+                    <select
+                        id="videoCourse"
+                        name="course"
+                    >
+
+                        <option value="">
+                            Select course
+                        </option>
+
+                        <option value="english-speaking">
+                            English Speaking
+                        </option>
+
+                        <option value="web-development">
+                            Web Development
+                        </option>
+
+                        <option value="digital-business">
+                            Digital Business
+                        </option>
+
+                        <option value="study-skills">
+                            Smart Study Skills
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Video URL -->
+
+                <div class="form-group">
+
+                    <label for="videoUrl">
+                        Video URL
+                    </label>
+
+                    <input
+                        type="url"
+                        id="videoUrl"
+                        name="videoUrl"
+                        placeholder="https://..."
+                        required
+                    >
+
+                    <small>
+                        Use a video URL that you have
+                        permission to distribute.
+                    </small>
+
+                </div>
+
+
+                <!-- Video Number -->
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="videoNumber">
+                            Lesson Number
+                        </label>
+
+                        <input
+                            type="number"
+                            id="videoNumber"
+                            name="lessonNumber"
+                            min="1"
+                            placeholder="1"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="videoDuration">
+                            Duration
+                        </label>
+
+                        <input
+                            type="text"
+                            id="videoDuration"
+                            name="duration"
+                            placeholder="12:30"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- Publish -->
+
+                <div class="form-actions">
+
+                    <button
+                        type="button"
+                        class="cancel-button"
+                        id="cancelVideo"
+                    >
+                        Cancel
+                    </button>
+
+
+                    <button
+                        type="submit"
+                        class="publish-button"
+                    >
+                        <span>
+                            🚀
+                        </span>
+
+                        Publish Video
+                    </button>
+
+                </div>
+
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         TOAST
+    ========================================== -->
+
+    <div
+        class="admin-toast"
+        id="adminToast"
+    ></div>
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+
+    <script src="admin.js"></script>
+
+</body>
+</html>
