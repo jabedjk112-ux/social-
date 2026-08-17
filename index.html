@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LM Learn</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Telegram Web App -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+
+<body>
+
+    <!-- =========================
+         APP HEADER
+    ========================== -->
+    <header class="app-header">
+
+        <div class="brand">
+            <div class="brand-logo">LM</div>
+
+            <div class="brand-text">
+                <h1>LM Learn</h1>
+                <span>Learn something new</span>
+            </div>
+        </div>
+
+        <button class="profile-button" id="profileButton">
+            <span>👤</span>
+        </button>
+
+    </header>
+
+
+    <!-- =========================
+         WELCOME SECTION
+    ========================== -->
+    <section class="welcome-section">
+
+        <div class="welcome-content">
+
+            <span class="welcome-small">
+                👋 Welcome back
+            </span>
+
+            <h2>
+                Learn smarter.<br>
+                <span>Grow faster.</span>
+            </h2>
+
+            <p>
+                Discover useful courses, skills and educational videos
+                designed to help you learn every day.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SEARCH
+    ========================== -->
+    <section class="search-section">
+
+        <div class="search-box">
+
+            <span class="search-icon">🔍</span>
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search courses or videos..."
+                autocomplete="off"
+            >
+
+            <button id="clearSearch" class="clear-search">
+                ×
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CATEGORIES
+    ========================== -->
+    <section class="categories-section">
+
+        <div class="section-heading">
+
+            <h3>Explore</h3>
+
+            <button id="allCategories">
+                See all
+            </button>
+
+        </div>
+
+
+        <div class="category-list" id="categoryList">
+
+            <button
+                class="category-item active"
+                data-category="all"
+            >
+                <span class="category-icon">🔥</span>
+                <span>All</span>
+            </button>
+
+
+            <button
+                class="category-item"
+                data-category="language"
+            >
+                <span class="category-icon">🌍</span>
+                <span>Languages</span>
+            </button>
+
+
+            <button
+                class="category-item"
+                data-category="technology"
+            >
+                <span class="category-icon">💻</span>
+                <span>Technology</span>
+            </button>
+
+
+            <button
+                class="category-item"
+                data-category="business"
+            >
+                <span class="category-icon">💼</span>
+                <span>Business</span>
+            </button>
+
+
+            <button
+                class="category-item"
+                data-category="education"
+            >
+                <span class="category-icon">🎓</span>
+                <span>Education</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FEATURED COURSE
+    ========================== -->
+    <section class="featured-section">
+
+        <div class="section-heading">
+
+            <h3>Featured</h3>
+
+            <span class="section-badge">
+                NEW
+            </span>
+
+        </div>
+
+
+        <div class="featured-card">
+
+            <div class="featured-image">
+
+                <div class="featured-overlay">
+
+                    <span class="featured-tag">
+                        ⭐ Featured Course
+                    </span>
+
+                    <h3>
+                        Learn English<br>
+                        From Zero
+                    </h3>
+
+                    <p>
+                        Start your English learning journey today.
+                    </p>
+
+                    <button
+                        class="start-button"
+                        data-course="english-zero"
+                    >
+                        Start Learning
+                        <span>→</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTINUE LEARNING
+    ========================== -->
+    <section class="continue-section">
+
+        <div class="section-heading">
+
+            <h3>Continue Learning</h3>
+
+            <button id="viewAllContinue">
+                View all
+            </button>
+
+        </div>
+
+
+        <div
+            class="horizontal-courses"
+            id="continueCourses"
+        >
+
+            <article class="mini-course-card">
+
+                <div class="mini-thumbnail">
+                    🌍
+                </div>
+
+                <div class="mini-course-info">
+
+                    <h4>
+                        English Basics
+                    </h4>
+
+                    <p>
+                        Lesson 04
+                    </p>
+
+                    <div class="progress-bar">
+
+                        <div
+                            class="progress-value"
+                            style="width:45%"
+                        ></div>
+
+                    </div>
+
+                    <span class="progress-text">
+                        45% completed
+                    </span>
+
+                </div>
+
+            </article>
+
+
+            <article class="mini-course-card">
+
+                <div class="mini-thumbnail">
+                    💻
+                </div>
+
+                <div class="mini-course-info">
+
+                    <h4>
+                        Web Development
+                    </h4>
+
+                    <p>
+                        Lesson 02
+                    </p>
+
+                    <div class="progress-bar">
+
+                        <div
+                            class="progress-value"
+                            style="width:25%"
+                        ></div>
+
+                    </div>
+
+                    <span class="progress-text">
+                        25% completed
+                    </span>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         POPULAR COURSES
+    ========================== -->
+    <section class="courses-section">
+
+        <div class="section-heading">
+
+            <h3>Popular Courses</h3>
+
+            <button id="viewAllCourses">
+                See all
+            </button>
+
+        </div>
+
+
+        <div
+            class="course-grid"
+            id="courseGrid"
+        >
+
+            <!-- Course 01 -->
+
+            <article
+                class="course-card"
+                data-category="language"
+                data-title="English Speaking"
+            >
+
+                <div class="course-thumbnail language-thumbnail">
+
+                    <span class="course-icon">
+                        🇬🇧
+                    </span>
+
+                    <span class="course-duration">
+                        30 Lessons
+                    </span>
+
+                </div>
+
+
+                <div class="course-content">
+
+                    <div class="course-category">
+                        LANGUAGE
+                    </div>
+
+                    <h4>
+                        English Speaking
+                        From Beginner
+                    </h4>
+
+                    <p>
+                        Improve your everyday English
+                        speaking skills.
+                    </p>
+
+                    <div class="course-footer">
+
+                        <span>
+                            ▶ 30 Videos
+                        </span>
+
+                        <button
+                            class="course-open"
+                            data-course="english-speaking"
+                        >
+                            →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- Course 02 -->
+
+            <article
+                class="course-card"
+                data-category="technology"
+                data-title="Web Development"
+            >
+
+                <div class="course-thumbnail tech-thumbnail">
+
+                    <span class="course-icon">
+                        💻
+                    </span>
+
+                    <span class="course-duration">
+                        25 Lessons
+                    </span>
+
+                </div>
+
+
+                <div class="course-content">
+
+                    <div class="course-category">
+                        TECHNOLOGY
+                    </div>
+
+                    <h4>
+                        Web Development
+                        Basics
+                    </h4>
+
+                    <p>
+                        Learn HTML, CSS and JavaScript
+                        step by step.
+                    </p>
+
+                    <div class="course-footer">
+
+                        <span>
+                            ▶ 25 Videos
+                        </span>
+
+                        <button
+                            class="course-open"
+                            data-course="web-development"
+                        >
+                            →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- Course 03 -->
+
+            <article
+                class="course-card"
+                data-category="business"
+                data-title="Digital Business"
+            >
+
+                <div class="course-thumbnail business-thumbnail">
+
+                    <span class="course-icon">
+                        📈
+                    </span>
+
+                    <span class="course-duration">
+                        20 Lessons
+                    </span>
+
+                </div>
+
+
+                <div class="course-content">
+
+                    <div class="course-category">
+                        BUSINESS
+                    </div>
+
+                    <h4>
+                        Digital Business
+                        Fundamentals
+                    </h4>
+
+                    <p>
+                        Learn the basics of building
+                        an online business.
+                    </p>
+
+                    <div class="course-footer">
+
+                        <span>
+                            ▶ 20 Videos
+                        </span>
+
+                        <button
+                            class="course-open"
+                            data-course="digital-business"
+                        >
+                            →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- Course 04 -->
+
+            <article
+                class="course-card"
+                data-category="education"
+                data-title="Study Skills"
+            >
+
+                <div class="course-thumbnail education-thumbnail">
+
+                    <span class="course-icon">
+                        🧠
+                    </span>
+
+                    <span class="course-duration">
+                        15 Lessons
+                    </span>
+
+                </div>
+
+
+                <div class="course-content">
+
+                    <div class="course-category">
+                        EDUCATION
+                    </div>
+
+                    <h4>
+                        Smart Study Skills
+                    </h4>
+
+                    <p>
+                        Learn better ways to study
+                        and remember information.
+                    </p>
+
+                    <div class="course-footer">
+
+                        <span>
+                            ▶ 15 Videos
+                        </span>
+
+                        <button
+                            class="course-open"
+                            data-course="study-skills"
+                        >
+                            →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ADVERTISEMENT PLACEHOLDER
+    ========================== -->
+
+    <section class="advertisement-section">
+
+        <div class="ad-placeholder">
+
+            <span class="ad-label">
+                SPONSORED
+            </span>
+
+            <h4>
+                Advertisement
+            </h4>
+
+            <p>
+                Your advertisement can appear here.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         BOTTOM NAVIGATION
+    ========================== -->
+
+    <nav class="bottom-navigation">
+
+        <button
+            class="nav-item active"
+            data-page="home"
+        >
+            <span>⌂</span>
+            <small>Home</small>
+        </button>
+
+
+        <button
+            class="nav-item"
+            data-page="courses"
+        >
+            <span>▣</span>
+            <small>Courses</small>
+        </button>
+
+
+        <button
+            class="nav-item"
+            data-page="search"
+        >
+            <span>⌕</span>
+            <small>Search</small>
+        </button>
+
+
+        <button
+            class="nav-item"
+            data-page="profile"
+        >
+            <span>◉</span>
+            <small>Profile</small>
+        </button>
+
+    </nav>
+
+
+    <!-- =========================
+         COURSE MODAL
+    ========================== -->
+
+    <div
+        class="modal"
+        id="courseModal"
+        aria-hidden="true"
+    >
+
+        <div class="modal-overlay"></div>
+
+        <div class="modal-content">
+
+            <button
+                class="modal-close"
+                id="modalClose"
+            >
+                ×
+            </button>
+
+            <div
+                class="modal-course-icon"
+                id="modalCourseIcon"
+            >
+                📚
+            </div>
+
+            <span
+                class="modal-category"
+                id="modalCategory"
+            >
+                COURSE
+            </span>
+
+            <h2 id="modalTitle">
+                Course Title
+            </h2>
+
+            <p id="modalDescription">
+                Course description will appear here.
+            </p>
+
+            <button
+                class="modal-start"
+                id="modalStart"
+            >
+                Start Course
+                <span>→</span>
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         LOADING SCREEN
+    ========================== -->
+
+    <div
+        class="loading-screen"
+        id="loadingScreen"
+    >
+
+        <div class="loading-logo">
+            LM
+        </div>
+
+        <div class="loading-spinner"></div>
+
+        <p>
+            Loading LM Learn...
+        </p>
+
+    </div>
+
+
+    <!-- Main JavaScript -->
+    <script src="app.js"></script>
+
+</body>
+</html>
